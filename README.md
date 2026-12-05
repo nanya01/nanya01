@@ -1,6 +1,5 @@
 - 👋 Hi, I’m Peter Ahunanya
-- 👀 I’m interested in mobile development
-- 🌱 I’m  a flutter developer
+- 👀 I’m interested in Infrastructure and Cloud Security
 - 📫 How to reach me  via twitter:@_nanya1
 
 <!---
